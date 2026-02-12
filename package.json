@@ -1,0 +1,17 @@
+{
+  "name": "md2pdf",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "marked": "^17.0.2",
+    "mermaid": "^11.12.2",
+    "puppeteer": "^24.37.2"
+  }
+}
